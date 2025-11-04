@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1762294558 source:c:\users\20241002801743\documents\desafioarquivos2\operacoes.c
+	<stdio.h>
+	<string.h>
+	"dados.h"
+
+1762294162 c:\users\20241002801743\documents\desafioarquivos2\dados.h
+
+1762295169 source:c:\users\20241002801743\documents\desafioarquivos2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<locale.h>
+	"dados.h"
+	"operacoes.h"
+
+1762295094 c:\users\20241002801743\documents\desafioarquivos2\operacoes.h
+
